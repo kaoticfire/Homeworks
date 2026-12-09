@@ -60,7 +60,7 @@ soupsieve==4.0.0
 SQLAlchemy==1.4.36
 tomlkit==0.10.2
 urllib3==2.8.0
-virtualenv==21.14.7
+virtualenv==21.14.9
 virtualenv-clone==0.5.7
 webencodings==0.5.1
 Werkzeug==3.1.9
